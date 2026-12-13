@@ -19,3 +19,5 @@ Run it with:
 ```sh
 python3 main.py
 ```
+
+Entered in the [make.fun bounty](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b) by [@yicheng-ong](https://make.fun/@yicheng-ong).
